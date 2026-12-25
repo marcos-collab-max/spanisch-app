@@ -1,0 +1,58 @@
+¡Vamos! Spanisch – Offline auf dem Laptop (mit Chat-Lehrer ohne Internet)
+==========================================================================
+
+Einmalig einrichten (dafür braucht es noch Internet, ca. 15 Minuten)
+---------------------------------------------------------------------
+1. Python installieren
+   https://www.python.org/downloads/  ->  "Download Python" ausführen.
+   WICHTIG: Im ersten Fenster das Häkchen "Add python.exe to PATH" setzen.
+
+2. Ollama installieren
+   https://ollama.com/download  ->  Windows-Version installieren und starten.
+   Ollama läuft danach unsichtbar im Hintergrund (Lama-Symbol unten rechts).
+
+3. Das KI-Modell herunterladen (ca. 5 GB)
+   Windows-Taste drücken, "cmd" eingeben, Eingabeaufforderung öffnen und eintippen:
+       ollama pull qwen3:8b
+   Warten, bis "success" erscheint.
+
+   Ist dein Laptop eher schwach (weniger als 16 GB Arbeitsspeicher)?
+   Dann nimm ein kleineres Modell:   ollama pull gemma3:4b
+   Die App nimmt automatisch das Modell, das installiert ist.
+
+4. Den Ordner "spanisch-app" aus der ZIP-Datei an einen festen Ort entpacken,
+   z. B. in "Dokumente".
+
+Lernen (ab jetzt komplett ohne Internet)
+----------------------------------------
+- Doppelklick auf START.bat
+  Ein schwarzes Fenster öffnet sich und danach die App im Browser.
+  Das schwarze Fenster offen lassen, solange du lernst.
+- Im Tab "Lehrer" steht dann: "Läuft offline über Ollama auf deinem Laptop".
+- Als App installieren: In Chrome oder Edge in der Adressleiste auf das
+  Installieren-Symbol klicken. Vokabeln und Grammatik gehen dann sogar
+  ohne START.bat. Für den Chat-Lehrer muss START.bat laufen.
+
+Mit dem Handy im gleichen WLAN
+------------------------------
+- Statt START.bat die Datei START-mit-Handy.bat starten.
+- Im schwarzen Fenster steht eine Adresse wie http://192.168.1.23:8080/index.html
+  Diese im Handy-Browser öffnen. Windows fragt beim ersten Mal nach der
+  Firewall: "Zulassen" (nur private Netzwerke) wählen.
+- Hinweis: Dann kann jedes Gerät in diesem WLAN die App und den Lehrer nutzen.
+  Zuhause unproblematisch, in öffentlichen WLANs besser nur START.bat nehmen.
+
+Gut zu wissen
+-------------
+- Der lokale Lehrer ist etwas schwächer als Claude und braucht pro Antwort
+  einige Sekunden (je nach Laptop 5–30 s).
+- Anderes Modell: in der Eingabeaufforderung im Ordner der App
+      py lehrer.py --modell gemma3:12b
+- Dein Lernfortschritt wird im Browser gespeichert. Unter "Mehr" kannst du ihn
+  per Code zur Claude-Version übertragen und zurück.
+
+Probleme?
+---------
+- "Python wurde nicht gefunden": Python neu installieren, Häkchen "Add to PATH".
+- "Ollama ist nicht erreichbar": Ollama-Programm starten und START.bat neu öffnen.
+- "Modell ist nicht installiert": Schritt 3 ausführen.
